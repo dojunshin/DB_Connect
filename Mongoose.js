@@ -34,6 +34,6 @@ const newUser = new user({
 //DATA SAVE
 // newUser.save().then((value)=>console.log('value', value))
 
-//DATA SEARCH => find안에 조건 삽입
+//DATA SEARCH => find안에 조건 삽입 -_표시를 하면 해당 컬럼은 제외가능
 user.find({name: '찢'}).select('name email -_id')
 .then((value)=>console.log('All_DATA', value))
