@@ -1,0 +1,12 @@
+<procedures>
+  <procedure name="getUser">
+    <package>PKG_DOJUNAPI</package>
+    <proc>PC_GET_DOJUNAPI</proc>
+    <params>IN_PTNO, IP_IN, OUT_CURSOR</params>
+  </procedure>
+  <procedure name="setUser">
+    <package>PKG_DOJUNAPI</package>
+    <proc>PC_SET_DOJUNAPI</proc>
+    <params>IN_PTNO, IN_WKID, IO_ERRYN, IO_ERRMSG</params>
+  </procedure>
+</procedures>
