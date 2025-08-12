@@ -25,15 +25,15 @@ const user = mongoose.model('user',userSchema)
 
 //ex
 const newUser = new user({
-    name: '찢',
-    email: '찢@example.com',
+    name: '근쥐',
+    email: '근쥐@example.com',
     password: 'pw1234',
     // age: 30
 })
 
 //DATA SAVE
-// newUser.save().then((value)=>console.log('value', value))
+newUser.save().then((value)=>console.log('value', value))
 
 //DATA SEARCH => find안에 조건 삽입 -_표시를 하면 해당 컬럼은 제외가능
-user.find({name: '찢'}).select('name email -_id')
-.then((value)=>console.log('All_DATA', value))
+// user.find({name: '찢'}).select('name email -_id')
+// .then((value)=>console.log('All_DATA', value))
