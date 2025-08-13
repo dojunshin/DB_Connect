@@ -3,7 +3,7 @@ const oracledb = require('oracledb');
 async function getConnection() {
   return await oracledb.getConnection({
     user: 'dojunapi',
-    password: '비밀번호',
+    password: 'dojunapi1',
     connectString: 'do-dul.kro.kr:1521/orcl'
   });
 }
