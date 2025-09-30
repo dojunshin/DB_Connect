@@ -25,7 +25,7 @@ const user = mongoose.model('user',userSchema)
 
 //ex
 const newUser = new user({
-    name: '근쥐',
+    name: '근쥐234',
     email: '근쥐@example.com',
     password: 'pw1234',
     // age: 30
